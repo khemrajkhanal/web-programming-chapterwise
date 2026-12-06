@@ -1,7 +1,7 @@
 * {
     background-color: #acbad4;
     font-family: Arial, sans-serif;
-    font-size: 16px;
+    font-size: 22px;
 }
 
 body {
@@ -10,37 +10,41 @@ body {
     align-items: center;
     text-align: center;
     height: 100vh;
+    margin: 0;
 }
 
-form{
-    border: 3px solid black;
-    padding: 20px;
-    margin: 0px auto;
-    width: 320px;
+form {
+    border: 4px solid black;
+    padding: 50px 40px;
+    margin: 0 auto;
+    width: 520px;
+    max-width: 90%;
     border-radius: 80px;
 }
 
-input[type=text], input[type=password]{
-    width: 50%;
-    padding: 12px 20px;
-    margin: 8px 0;
+input[type=text], input[type=password] {
+    width: 80%;
+    padding: 18px 26px;
+    margin: 14px 0;
     display: inline-block;
-    border: 1px solid #ded6d6;
+    border: 2px solid #ded6d6;
+    border-radius: 12px;
     box-sizing: border-box;
+    font-size: 22px;
 }
 
 button {
     background-color: #040404;
     color: white;
-    padding:14px 10px;
-    margin: 0px auto;
+    padding: 18px 20px;
+    margin: 20px auto 0;
     border-radius: 9999px;
+    border: none;
     cursor: pointer;
-    width: 25%;
-    position: center;
-    justify-content: center;
+    width: 45%;
+    font-size: 22px;
 }
 
 button:hover {
-  opacity: 0.8;
+    opacity: 0.8;
 }
