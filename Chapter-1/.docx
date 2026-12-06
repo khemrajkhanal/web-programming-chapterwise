@@ -1,11 +1,11 @@
-<h1>Title: Login and Sign Up Page</h1>
+Title: Login and Sign Up Page
 
-<h2>Introduction: </h2>
-<p>This project is a login and sign uppage built from HTML and CSS. This login page (index.html) links to the sign-up page (signup.html) and both pages share one external CSS (styles.css). The sign up page checks the password and confirm password match before creating the account.</p>
+Introduction: 
+This project is a login and sign uppage built from HTML and CSS. This login page (index.html) links to the sign-up page (signup.html) and both pages share one external CSS (styles.css). The sign up page checks the password and confirm password match before creating the account.
  
 
-<h2>HTML concepts:</h2>
-<p>
+HTML concepts:
+
 <!DOXTYPE html>, <html>, <head>, <body>: Basic page structure, this is  outline of the html code.
 <link rel="styles.css">: Connects the external CSS file to signup and login page.
 <main>: this is the main section of the page.
@@ -14,11 +14,9 @@
 <button>: Button to submit the form.
 <a href>: links to another page.
 <id>: gives an element a unique name so CSS/JS can find it.
-</p>
 
+CSS concepts:
 
-<h2>CSS concepts:</h2>
-<p>
 " * ": Universal selector, applies to all elements(background, fonts)
 Type selectors: bosy, form, button
 Attribute Selectors: input[type=text], input[type=password]
@@ -27,11 +25,8 @@ Flexbox: display:flex; justify-content:center; align-items: center  (centers the
 border-radius: rounded corners
 :hover  (button fades with opacity : 0.8)
 Units: px, %, vh
-</p>
 
-<h2>JavaScript Concept:</h2>
-<p>
+
+JavaScript Concept:
+
 Here javascript is used to confirms if the password is same while creating an account.
-
-- 
-</h2>
