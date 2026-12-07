@@ -1,0 +1,24 @@
+main{
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E5E569;
+    width: 778px;
+    height: 1024px;
+    left: 662px;
+}
+
+.logo{
+    display: block;
+    object-fit: contain;
+    width: 839px;
+    height: 428px;
+    top: 210px;
+    left: 598px
+}
