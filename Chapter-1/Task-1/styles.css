@@ -1,7 +1,14 @@
 * {
+    margin: 0;
+    padding: 0;
     background-color: #acbad4;
     font-family: Arial, sans-serif;
     font-size: 22px;
+}
+.username {
+    display: flex;
+    justify-content: center;    
+    direction: column;
 }
 
 body {

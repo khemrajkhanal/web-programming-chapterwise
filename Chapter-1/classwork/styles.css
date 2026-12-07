@@ -1,0 +1,42 @@
+*{
+    margin: 5px;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f6f8; /* Light blue-grey background */
+    color: #333;
+    line-height: 1.6;
+}
+.container {
+    border: solid;
+    padding: 20px;
+}
+.username {
+    display: flex;  
+    flex-direction: column;
+    padding: 20px;
+}
+.password {
+    display: flex; 
+    flex-direction: column;
+    padding: 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+button{
+    background-color: #040404;
+    color: white;
+    padding: 18px;
+    margin: 20px;
+    border-radius: 9999px;
+    border: none;
+    cursor: pointer;
+    width: 45%;
+    font-size: 22px;
+}
