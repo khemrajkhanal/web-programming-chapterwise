@@ -1,24 +1,182 @@
-main{
-    display: flex;
-    justify-content: flex-end;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+html{
+    font-size: 0.85vw;
+}
 
-#container{
+:root{
+    --blue: #3d57ff;
+    --purple: #9b4dff;
+    --grey-bg: #f3f3f3;
+    --text: #555;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+.page{
     display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: #E5E5E569;
-    width: 778px;
-    height: 1024px;
-    left: 662px;
+    min-height: 60.5rem;
+}
+
+.left{
+    width: 50%;
+    background: #fff;
+    padding: 3rem 0 0 6rem;
+
 }
 
 .logo{
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--blue);
+    line-height: 8rem;
+    margin-bottom: 5rem;
+}
+
+
+h1{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--blue);
+    line-height: 3.5rem;
+    margin-bottom: 1.5rem;
+    white-space: nowrap;
+}
+
+.welcome{
+    font-size: 1.2rem;
+    color: var(--text);
+    line-height: 1.5rem;
+    margin-bottom: 1.6rem;
+}
+
+.emailLabel{
+    font-size: 1.2rem;
+    color: var(--purple);
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.emaildiv, .passdiv{
+    width: 38rem;
+    height: 4.5rem;
+    margin-left: 0.5rem;
+    border: 1px solid #ccc;
+    padding: 0.8rem 1.8rem;
+}
+
+.emaildiv{
+    border-left: 0.3rem solid var(--blue);
+}
+
+.passdiv label, .emaildiv label{
     display: block;
-    object-fit: contain;
-    width: 839px;
-    height: 428px;
-    top: 210px;
-    left: 598px
+    font-size: 1.25rem;
+    color: #444;
+}
+
+.passdiv input, .emaildiv input{
+    width: 100%;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    color: var(--blue);
+    background: transparent;
+}
+
+.options{
+  display: flex;
+  align-items: center;
+  width: 37.8rem;
+  margin: 1.4rem 0 0 0.3rem;
+  font-size: 1.3rem; 
+  justify-content: space-between;
+  }
+
+.remember input{
+  margin: 0 0.8rem 0 2.3rem;
+}
+
+.forgot{
+  color: var(--text);
+  text-decoration: none;
+}
+
+.buttons{
+  display: flex;
+  gap: 2.3rem;
+  margin-top: 4.7rem;
+}
+.btn{
+  width: 8.8rem;
+  height: 3.8rem;
+  font-size: 1.3rem;
+  cursor: pointer;
+  border: 1px solid var(--blue);
+}
+
+.btn-login{
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 0.5rem 0.4rem rgba(61, 87, 255, 0.3);
+}
+
+.btn-signup{
+  background: #fff;
+  color: var(--blue);
+}
+
+.social{
+  display: flex;
+  align-items: center;
+  margin-top: 5.4rem;
+  font-size: 1.25rem;
+}
+
+.social span{
+  width: 12rem;
+}
+
+.social a{
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 5.5rem;
+}
+
+.right{
+  width: 54.3%;
+  background: var(--grey-bg);
+  padding: 6.4rem 0 0 9.6rem;
+}
+
+nav{
+  display: flex;
+  gap: 3.7rem;
+}
+
+nav a{
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.7rem;
+  padding-bottom: 0.4rem;
+}
+
+nav a.current {
+  border-bottom: 0.2rem solid var(--blue);
+}
+
+.mailGuy{
+  display: block;
+  width: 44rem;
+  margin: 8.2rem 0 0 -5rem;
 }
